@@ -11,7 +11,11 @@ import {
   Coffee,
   ChevronLeft,
   ChevronRight,
+<<<<<<< HEAD
   RotateCcw
+=======
+  KeyRound
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { useAuth } from '../context/AuthContext';
@@ -23,9 +27,16 @@ const Sidebar = ({
   isMobileOpen, 
   setIsMobileOpen,
   isCollapsed,
+<<<<<<< HEAD
   setIsCollapsed
 }) => {
   const { stokAlertCount, resetToSeed } = useStore();
+=======
+  setIsCollapsed,
+  onOpenAccountModal
+}) => {
+  const { stokAlertCount } = useStore();
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
   const { logout } = useAuth();
 
   const navItems = [
@@ -51,6 +62,7 @@ const Sidebar = ({
     }
   };
 
+<<<<<<< HEAD
   const handleResetData = () => {
     if (window.confirm('Reset semua data ke data awal Family Kupi?')) {
       resetToSeed();
@@ -58,6 +70,8 @@ const Sidebar = ({
     }
   };
 
+=======
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
   return (
     <>
       {/* Mobile Backdrop */}
@@ -83,7 +97,11 @@ const Sidebar = ({
             {!isCollapsed && (
               <div className="leading-tight truncate">
                 <h1 className="font-extrabold text-base text-[#4A2C0A] tracking-tight truncate">
+<<<<<<< HEAD
                   Family Kupi
+=======
+                  Warung Bu Maya
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
                 </h1>
                 <p className="text-[11px] font-medium text-[#E8913A] tracking-wide truncate">
                   Ngopi • Makan • Santai
@@ -139,6 +157,7 @@ const Sidebar = ({
           })}
         </nav>
 
+<<<<<<< HEAD
         {/* Bottom Section: Reset Seed & Logout */}
         <div className="p-3 border-t border-[#E8913A]/20 bg-white/40 space-y-1">
           {/* Quick Reset Demo Data */}
@@ -150,13 +169,30 @@ const Sidebar = ({
             <RotateCcw className="w-4 h-4 flex-shrink-0 text-amber-600" />
             {!isCollapsed && (
               <span className="ml-3 truncate">Reset Data Demo</span>
+=======
+        {/* Bottom Section: Account Settings & Logout */}
+        <div className="p-3 border-t border-[#E8913A]/20 bg-white/40 space-y-1">
+          {/* Account Settings */}
+          <button
+            onClick={onOpenAccountModal}
+            title={isCollapsed ? 'Ganti Username & Sandi' : undefined}
+            className="w-full flex items-center px-3 py-2 rounded-xl text-xs font-semibold text-[#8C5A2B] hover:text-[#4A2C0A] hover:bg-amber-100/60 transition-colors"
+          >
+            <KeyRound className="w-4 h-4 flex-shrink-0 text-[#E8913A]" />
+            {!isCollapsed && (
+              <span className="ml-3 truncate">Ganti Akun & Sandi</span>
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
             )}
           </button>
 
           {/* Logout */}
           <button
             onClick={() => {
+<<<<<<< HEAD
               if (window.confirm('Yakin ingin keluar dari sistem Family Kupi?')) {
+=======
+              if (window.confirm('Yakin ingin keluar dari sistem Warung Bu Maya?')) {
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
                 logout();
                 toast.success('Sampai jumpa Bu Maya!');
               }

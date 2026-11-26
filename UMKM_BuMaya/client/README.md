@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 # ☕ Digital Twin Family Kupi — Frontend (Client)
 
 Panduan lengkap instalasi dan menjalankan antarmuka (*frontend*) aplikasi **Digital Twin Family Kupi** pada laptop baru / laptop kawan.
+=======
+# ☕ Digital Twin Warung Bu Maya — Frontend (Client)
+
+Panduan lengkap instalasi dan menjalankan antarmuka (*frontend*) aplikasi **Digital Twin Warung Bu Maya** pada laptop baru / laptop kawan.
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 
 ---
 
@@ -72,7 +78,11 @@ Jika berhasil, terminal akan menampilkan output seperti ini:
 ### Langkah 5: Buka di Browser
 1. Buka peramban web (Chrome / Edge / Firefox).
 2. Ketik alamat: **`http://localhost:5173`** lalu tekan Enter.
+<<<<<<< HEAD
 3. Halaman Login **Digital Twin Family Kupi** akan tampil.
+=======
+3. Halaman Login **Digital Twin Warung Bu Maya** akan tampil.
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 
 ---
 

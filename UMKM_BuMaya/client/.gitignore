@@ -23,6 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
+<<<<<<< HEAD
 # ==========================================
 # Halaman yang tidak di-up ke Git (Task Split / Private)
 # ==========================================
@@ -32,4 +33,7 @@ src/pages/PengeluaranPage.jsx
 src/pages/PesananPage.jsx
 src/pages/RekapUsahaPage.jsx
 src/pages/StokBahanPage.jsx
+=======
+
+>>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 
