@@ -1,9 +1,5 @@
 import React, { useState } from 'react';
-<<<<<<< HEAD
-import { Coffee, Lock, User, ArrowRight, Sparkles } from 'lucide-react';
-=======
 import { Coffee, Lock, User, ArrowRight, Sparkles, AlertCircle } from 'lucide-react';
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 
@@ -12,13 +8,6 @@ const LoginPage = () => {
   const [username, setUsername] = useState('bumaya');
   const [password, setPassword] = useState('familykupi123');
   const [loading, setLoading] = useState(false);
-<<<<<<< HEAD
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (!username.trim() || !password) {
-      toast.error('Harap isi username dan password!');
-=======
   const [errorMessage, setErrorMessage] = useState('');
 
   const handleSubmit = async (e) => {
@@ -29,22 +18,10 @@ const LoginPage = () => {
       const msg = 'Harap isi username dan password!';
       setErrorMessage(msg);
       toast.error(msg);
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
       return;
     }
 
     setLoading(true);
-<<<<<<< HEAD
-    setTimeout(() => {
-      const res = login(username, password);
-      setLoading(false);
-      if (res.success) {
-        toast.success('Selamat Datang, Bu Maya! Selamat bertransaksi.');
-      } else {
-        toast.error(res.message);
-      }
-    }, 400);
-=======
     try {
       const res = await login(username, password);
       setLoading(false);
@@ -61,16 +38,12 @@ const LoginPage = () => {
       setErrorMessage(errorText);
       toast.error(errorText);
     }
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
   };
 
   const setDemoCredentials = () => {
     setUsername('bumaya');
     setPassword('familykupi123');
-<<<<<<< HEAD
-=======
     setErrorMessage('');
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
     toast.success('Kredensial demo Bu Maya terisi!');
   };
 
@@ -88,11 +61,7 @@ const LoginPage = () => {
             <Coffee className="w-7 h-7" />
           </div>
           <div>
-<<<<<<< HEAD
-            <h1 className="text-2xl font-black tracking-tight text-[#FFF5E6]">Family Kupi</h1>
-=======
             <h1 className="text-2xl font-black tracking-tight text-[#FFF5E6]">Warung Bu Maya</h1>
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
             <p className="text-xs font-semibold text-amber-200 tracking-wider">NGOPI • MAKAN • SANTAI</p>
           </div>
         </div>
@@ -101,13 +70,8 @@ const LoginPage = () => {
         <div className="relative z-10 my-8 bg-black/25 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-2xl">
           <div className="relative h-44 sm:h-52 w-full rounded-xl overflow-hidden mb-4 border border-white/20">
             <img 
-<<<<<<< HEAD
-              src="/warung_hero.webp" 
-              alt="Warung Family Kupi" 
-=======
               src="/observasi_wawancara.jpg" 
               alt="Observasi Wawancara Warung Bu Maya" 
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
               className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
               onError={(e) => {
                 e.target.style.display = 'none';
@@ -120,27 +84,16 @@ const LoginPage = () => {
             </div>
           </div>
           <h2 className="text-xl font-bold text-white leading-snug">
-<<<<<<< HEAD
             Sistem Informasi & Digital Twin Operasional
           </h2>
           <p className="text-xs sm:text-sm text-amber-100/80 mt-2 leading-relaxed">
-            Pantau arus pesanan, ketersediaan stok bahan baku, pemasukan harian, dan ringkasan laba usaha Family Kupi dalam satu dashboard modern dan terintegrasi.
-=======
-            Sistem Informasi & Digital Twin Operasional Warung Bu Maya
-          </h2>
-          <p className="text-xs sm:text-sm text-amber-100/80 mt-2 leading-relaxed">
             Pantau arus pesanan, ketersediaan stok bahan baku, pemasukan harian, dan ringkasan laba usaha Warung Bu Maya dalam satu dashboard modern dan terintegrasi.
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
           </p>
         </div>
 
         {/* Footer info */}
         <div className="relative z-10 text-xs text-amber-200/70">
-<<<<<<< HEAD
-          <p>© 2026 Digital Twin Family Kupi — Tim Pengembang Kelompok 19</p>
-=======
           <p>© 2026 Digital Twin Warung Bu Maya — Tim Pengembang Kelompok 19</p>
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
         </div>
       </div>
 
@@ -156,11 +109,7 @@ const LoginPage = () => {
               Masuk Dashboard
             </h2>
             <p className="mt-1 text-sm text-gray-500">
-<<<<<<< HEAD
-              Silakan masukkan akun Anda untuk mengelola warung Family Kupi.
-=======
               Silakan masukkan akun Anda untuk mengelola Warung Bu Maya.
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
             </p>
           </div>
 
@@ -179,8 +128,6 @@ const LoginPage = () => {
             </div>
           </div>
 
-<<<<<<< HEAD
-=======
           {/* Error Message Alert */}
           {errorMessage && (
             <div className="flex items-center space-x-3 p-3.5 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold shadow-sm animate-shake">
@@ -189,7 +136,6 @@ const LoginPage = () => {
             </div>
           )}
 
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
           <form onSubmit={handleSubmit} className="space-y-5">
             <div>
               <label className="block text-xs font-bold text-[#4A2C0A] uppercase tracking-wider mb-2">
@@ -202,14 +148,10 @@ const LoginPage = () => {
                 <input
                   type="text"
                   value={username}
-<<<<<<< HEAD
-                  onChange={(e) => setUsername(e.target.value)}
-=======
                   onChange={(e) => {
                     setUsername(e.target.value);
                     if (errorMessage) setErrorMessage('');
                   }}
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
                   placeholder="Masukkan username"
                   className="w-full pl-11 pr-4 py-3 bg-amber-50/40 border border-amber-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#E8913A] focus:bg-white transition-all text-[#4A2C0A]"
                   required
@@ -228,14 +170,10 @@ const LoginPage = () => {
                 <input
                   type="password"
                   value={password}
-<<<<<<< HEAD
-                  onChange={(e) => setPassword(e.target.value)}
-=======
                   onChange={(e) => {
                     setPassword(e.target.value);
                     if (errorMessage) setErrorMessage('');
                   }}
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
                   placeholder="Masukkan password"
                   className="w-full pl-11 pr-4 py-3 bg-amber-50/40 border border-amber-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#E8913A] focus:bg-white transition-all text-[#4A2C0A]"
                   required
@@ -254,11 +192,7 @@ const LoginPage = () => {
           </form>
 
           <div className="pt-2 text-center text-xs text-gray-400">
-<<<<<<< HEAD
-            Family Kupi • Warung Makan & Kopi Bu Maya
-=======
             Warung Bu Maya • Ngopi • Makan • Santai
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
           </div>
         </div>
       </div>

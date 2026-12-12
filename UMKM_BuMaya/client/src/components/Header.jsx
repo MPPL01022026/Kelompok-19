@@ -1,18 +1,10 @@
 import React, { useState, useEffect } from 'react';
-<<<<<<< HEAD
-import { Menu, Bell, AlertTriangle, Clock } from 'lucide-react';
-=======
 import { Menu, AlertTriangle, Clock, KeyRound } from 'lucide-react';
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 import { useAuth } from '../context/AuthContext';
 import { useStore } from '../context/StoreContext';
 import { formatTanggalLengkap } from '../utils/formatters';
 
-<<<<<<< HEAD
-const Header = ({ setIsMobileOpen, onOpenStokTab }) => {
-=======
 const Header = ({ setIsMobileOpen, onOpenStokTab, onOpenAccountModal }) => {
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
   const { user } = useAuth();
   const { stokAlertCount } = useStore();
   const [time, setTime] = useState(new Date());
@@ -25,8 +17,6 @@ const Header = ({ setIsMobileOpen, onOpenStokTab, onOpenAccountModal }) => {
   const todayStr = formatTanggalLengkap(time);
   const timeStr = time.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) + ' WIB';
 
-<<<<<<< HEAD
-=======
   const initials = (user?.nama || 'Bu Maya')
     .split(' ')
     .map((w) => w[0])
@@ -34,7 +24,6 @@ const Header = ({ setIsMobileOpen, onOpenStokTab, onOpenAccountModal }) => {
     .join('')
     .toUpperCase();
 
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
   return (
     <header className="sticky top-0 z-30 flex items-center justify-between px-4 sm:px-6 py-3.5 bg-white/90 backdrop-blur-md border-b border-amber-100 shadow-sm">
       {/* Left: Mobile Toggle & Greeting */}
@@ -81,18 +70,6 @@ const Header = ({ setIsMobileOpen, onOpenStokTab, onOpenAccountModal }) => {
           </button>
         )}
 
-<<<<<<< HEAD
-        {/* User avatar pill */}
-        <div className="flex items-center space-x-2.5 pl-2 py-1 pr-1 bg-[#FFF5E6] rounded-full border border-amber-200">
-          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-tr from-[#E8913A] to-[#F59E0B] flex items-center justify-center text-white text-xs sm:text-sm font-bold shadow-sm">
-            BM
-          </div>
-          <div className="hidden sm:block pr-3 text-left leading-tight">
-            <p className="text-xs font-bold text-[#4A2C0A]">{user?.nama || 'Bu Maya'}</p>
-            <p className="text-[10px] text-[#8C5A2B]">Owner</p>
-          </div>
-        </div>
-=======
         {/* User avatar pill - Clickable to open Account Modal */}
         <button
           onClick={onOpenAccountModal}
@@ -110,7 +87,6 @@ const Header = ({ setIsMobileOpen, onOpenStokTab, onOpenAccountModal }) => {
           </div>
           <KeyRound className="w-3.5 h-3.5 text-[#E8913A] ml-1 opacity-70 group-hover:opacity-100" />
         </button>
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
       </div>
     </header>
   );

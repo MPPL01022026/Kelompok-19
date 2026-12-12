@@ -1,8 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-<<<<<<< HEAD
-=======
 import { api } from '../services/api';
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 
 const AuthContext = createContext();
 
@@ -16,34 +13,6 @@ export const AuthProvider = ({ children }) => {
     }
   });
 
-<<<<<<< HEAD
-  const login = (username, password) => {
-    // Default admin seed: username "bumaya", password "familykupi123"
-    if (username.trim().toLowerCase() === 'bumaya' && password === 'familykupi123') {
-      const userData = {
-        id: 1,
-        username: 'bumaya',
-        nama: 'Bu Maya',
-        role: 'Pemilik Warung',
-      };
-      setUser(userData);
-      localStorage.setItem('family_kupi_user', JSON.stringify(userData));
-      return { success: true };
-    }
-    return { 
-      success: false, 
-      message: 'Username atau password salah! Gunakan: bumaya / familykupi123' 
-    };
-  };
-
-  const logout = () => {
-    setUser(null);
-    localStorage.removeItem('family_kupi_user');
-  };
-
-  return (
-    <AuthContext.Provider value={{ user, login, logout, isAuthenticated: !!user }}>
-=======
   const [loading, setLoading] = useState(true);
 
   // Check session on mount
@@ -118,7 +87,6 @@ export const AuthProvider = ({ children }) => {
 
   return (
     <AuthContext.Provider value={{ user, login, logout, updateProfile, isAuthenticated: !!user, loading }}>
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
       {children}
     </AuthContext.Provider>
   );

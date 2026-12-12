@@ -4,9 +4,6 @@ import { useAuth } from './context/AuthContext';
 import LoginPage from './pages/LoginPage';
 import Sidebar from './components/Sidebar';
 import Header from './components/Header';
-<<<<<<< HEAD
-import DashboardPage from './pages/DashboardPage';
-=======
 import AccountModal from './components/AccountModal';
 import DashboardPage from './pages/DashboardPage';
 import PesananPage from './pages/PesananPage';
@@ -15,17 +12,13 @@ import PemasukanPage from './pages/PemasukanPage';
 import PengeluaranPage from './pages/PengeluaranPage';
 import RekapUsahaPage from './pages/RekapUsahaPage';
 import MenuPage from './pages/MenuPage';
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 
 const App = () => {
   const { isAuthenticated } = useAuth();
   const [currentTab, setCurrentTab] = useState('dashboard');
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const [isCollapsed, setIsCollapsed] = useState(false);
-<<<<<<< HEAD
-=======
   const [isAccountModalOpen, setIsAccountModalOpen] = useState(false);
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
 
   // If not logged in, show login page
   if (!isAuthenticated) {
@@ -97,10 +90,7 @@ const App = () => {
         setIsMobileOpen={setIsMobileOpen}
         isCollapsed={isCollapsed}
         setIsCollapsed={setIsCollapsed}
-<<<<<<< HEAD
-=======
         onOpenAccountModal={() => setIsAccountModalOpen(true)}
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
       />
 
       {/* Main Content Area */}
@@ -109,10 +99,7 @@ const App = () => {
         <Header 
           setIsMobileOpen={setIsMobileOpen} 
           onOpenStokTab={() => setCurrentTab('stok')} 
-<<<<<<< HEAD
-=======
           onOpenAccountModal={() => setIsAccountModalOpen(true)}
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
         />
 
         {/* Scrollable Page Body */}
@@ -128,15 +115,12 @@ const App = () => {
           </div>
         </main>
       </div>
-<<<<<<< HEAD
-=======
 
       {/* Modal Ganti Username & Sandi */}
       <AccountModal
         isOpen={isAccountModalOpen}
         onClose={() => setIsAccountModalOpen(false)}
       />
->>>>>>> 95034dd9f0f7ac1e9b245255c11fde17c96f2869
     </div>
   );
 };
